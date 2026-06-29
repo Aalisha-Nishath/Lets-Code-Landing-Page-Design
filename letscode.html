@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<title>Let's Code | Developer Universe</title>
+
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;600;700;800&family=Pacifico&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+
+<style>
+
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+
+body{
+
+background:#09051A;
+color:#F8FAFF;
+font-family:Inter,sans-serif;
+overflow-x:hidden;
+
+}
+
+
+
+body:before{
+
+content:"";
+
+position:fixed;
+
+width:600px;
+height:600px;
+
+background:#8B5CF633;
+
+filter:blur(180px);
+
+top:-200px;
+right:-200px;
+
+z-index:-1;
+
+}
+
+
+
+
+
+nav{
+
+position:fixed;
+
+width:100%;
+
+padding:22px 8%;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+background:#09051Acc;
+
+backdrop-filter:blur(18px);
+
+z-index:10;
+
+}
+
+
+
+.logo{
+
+font-family:Pacifico;
+
+font-size:34px;
+
+color:#C084FC;
+
+}
+
+
+
+
+
+nav a{
+
+text-decoration:none;
+
+color:#DDD6FE;
+
+margin-left:25px;
+
+}
+
+
+
+
+.btn{
+
+padding:14px 30px;
+
+border-radius:40px;
+
+background:
+
+linear-gradient(
+45deg,
+#8B5CF6,
+#EC4899
+);
+
+color:white!important;
+
+font-weight:800;
+
+
+}
+
+
+
+
+.hero{
+
+
+min-height:100vh;
+
+padding:150px 8% 80px;
+
+display:flex;
+
+align-items:center;
+
+gap:80px;
+
+
+}
+
+
+
+
+.hero h1{
+
+
+font-family:"Space Grotesk";
+
+font-size:72px;
+
+line-height:1.05;
+
+
+}
+
+
+
+
+
+.gradient{
+
+
+background:
+
+linear-gradient(
+90deg,
+#38BDF8,
+#C084FC,
+#FB7185
+);
+
+
+-webkit-background-clip:text;
+
+color:transparent;
+
+
+}
+
+
+
+
+.hero p{
+
+
+font-size:21px;
+
+color:#C4B5FD;
+
+max-width:650px;
+
+line-height:1.7;
+
+margin:30px 0;
+
+
+}
+
+
+
+
+.dashboard{
+
+
+width:440px;
+
+background:#140B2D;
+
+padding:35px;
+
+border-radius:30px;
+
+border:1px solid #C084FC44;
+
+box-shadow:
+
+0 0 80px #8B5CF644;
+
+
+}
+
+
+
+.box{
+
+
+background:#09051A;
+
+padding:22px;
+
+border-radius:20px;
+
+margin-bottom:18px;
+
+border:1px solid #ffffff15;
+
+
+}
+
+
+
+.box span{
+
+color:#38BDF8;
+
+font-weight:bold;
+
+}
+
+
+
+
+
+section{
+
+padding:100px 8%;
+
+}
+
+
+
+
+
+.title{
+
+
+font-family:Cinzel;
+
+text-align:center;
+
+font-size:45px;
+
+margin-bottom:55px;
+
+
+}
+
+
+
+
+.grid{
+
+
+display:grid;
+
+grid-template-columns:
+
+repeat(auto-fit,minmax(260px,1fr));
+
+gap:25px;
+
+
+}
+
+
+
+
+.card{
+
+
+background:#140B2D;
+
+padding:32px;
+
+border-radius:25px;
+
+border:1px solid #ffffff12;
+
+transition:.3s;
+
+
+}
+
+
+
+
+.card:hover{
+
+
+transform:translateY(-10px);
+
+border-color:#C084FC;
+
+box-shadow:0 20px 50px #000;
+
+
+}
+
+
+
+
+.card h3{
+
+
+color:#F9A8D4;
+
+margin-bottom:15px;
+
+
+}
+
+
+
+
+
+.journey{
+
+
+display:flex;
+
+justify-content:center;
+
+gap:20px;
+
+flex-wrap:wrap;
+
+
+}
+
+
+
+
+.step{
+
+
+width:220px;
+
+background:#140B2D;
+
+padding:30px;
+
+border-radius:25px;
+
+
+}
+
+
+
+.step b{
+
+
+font-size:40px;
+
+color:#38BDF8;
+
+
+}
+
+
+
+
+.community{
+
+
+padding:70px;
+
+border-radius:40px;
+
+background:
+
+linear-gradient(
+
+135deg,
+
+#8B5CF633,
+
+#EC489933
+
+);
+
+
+border:1px solid #ffffff20;
+
+
+}
+
+
+
+.community h1{
+
+font-size:45px;
+
+font-family:"Space Grotesk";
+
+}
+
+
+
+
+
+.price{
+
+font-size:50px;
+
+color:#38BDF8;
+
+}
+
+
+
+
+footer{
+
+
+padding:40px;
+
+text-align:center;
+
+color:#A5B4FC;
+
+
+}
+
+
+
+
+@media(max-width:900px){
+
+
+.hero{
+
+flex-direction:column;
+
+}
+
+
+.hero h1{
+
+font-size:45px;
+
+}
+
+
+.dashboard{
+
+width:100%;
+
+}
+
+
+}
+
+
+
+</style>
+
+
+</head>
+
+
+<body>
+
+
+
+
+<nav>
+
+
+<div class="logo">
+
+Let's Code
+
+</div>
+
+
+
+<div>
+
+<a href="#">Explore</a>
+
+<a href="#">Community</a>
+
+<a href="#">Careers</a>
+
+
+<a class="btn">
+
+Join Universe
+
+</a>
+
+
+</div>
+
+
+</nav>
+
+
+
+
+
+
+
+<section class="hero">
+
+
+<div>
+
+
+<h1>
+
+
+Where curious minds
+
+<span class="gradient">
+
+become exceptional developers
+
+</span>
+
+
+</h1>
+
+
+
+<p>
+
+More than resources.  
+A complete developer universe to learn,
+build projects, master interviews,
+connect with builders and unlock opportunities.
+
+</p>
+
+
+
+<a class="btn">
+
+Start Your Journey
+
+</a>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="dashboard">
+
+
+<h2>
+
+Developer Universe
+
+</h2>
+
+
+<br>
+
+
+<div class="box">
+
+🚀 <span>Learning Galaxy</span>
+
+<br>
+
+Roadmaps • Courses • Notes
+
+</div>
+
+
+
+<div class="box">
+
+⚡ <span>Interview Portal</span>
+
+<br>
+
+Company kits • Mock interviews
+
+</div>
+
+
+
+<div class="box">
+
+🌌 <span>Career Engine</span>
+
+<br>
+
+Jobs • Community • Growth
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<section>
+
+
+<h2 class="title">
+
+Everything Inside One Universe
+
+</h2>
+
+
+
+<div class="grid">
+
+
+<div class="card">
+
+<h3>
+
+Skill Roadmaps
+
+</h3>
+
+Follow structured paths from beginner to industry-ready developer.
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>
+
+Interview Intelligence
+
+</h3>
+
+Prepare smarter with company insights and experiences.
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>
+
+AI Career Studio
+
+</h3>
+
+Upgrade resumes, profiles and personal branding.
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>
+
+Developer Network
+
+</h3>
+
+Discover, connect and learn from developers.
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<section>
+
+
+<h2 class="title">
+
+Your Developer Evolution
+
+</h2>
+
+
+<div class="journey">
+
+
+<div class="step">
+
+<b>01</b>
+
+<h3>
+
+Explore
+
+</h3>
+
+Find your path
+
+</div>
+
+
+<div class="step">
+
+<b>02</b>
+
+<h3>
+
+Create
+
+</h3>
+
+Build real projects
+
+</div>
+
+
+<div class="step">
+
+<b>03</b>
+
+<h3>
+
+Master
+
+</h3>
+
+Crack interviews
+
+</div>
+
+
+<div class="step">
+
+<b>04</b>
+
+<h3>
+
+Launch
+
+</h3>
+
+Grow your career
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<section>
+
+
+<div class="community">
+
+
+<h1>
+
+Not just learning.
+A movement of builders.
+
+</h1>
+
+
+<br>
+
+
+<a class="btn">
+
+Join The Community
+
+</a>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<section>
+
+
+<h2 class="title">
+
+Premium Developer Vault
+
+</h2>
+
+
+
+<div class="grid">
+
+
+<div class="card">
+
+<h3>
+
+Placement Notes
+
+</h3>
+
+
+<p>
+
+Handcrafted interview resources
+
+</p>
+
+
+<div class="price">
+
+₹99
+
+</div>
+
+
+</div>
+
+
+
+<div class="card">
+
+
+<h3>
+
+Resume Studio
+
+</h3>
+
+
+<p>
+
+Modern recruiter-ready templates
+
+</p>
+
+
+<div class="price">
+
+₹99
+
+</div>
+
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>
+
+Startup Builder Kit
+
+</h3>
+
+
+<p>
+
+Everything creators need
+
+</p>
+
+
+<div class="price">
+
+₹199
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<footer>
+
+© 2026 Let's Code
+
+<br>
+
+Explore. Build. Become.
+
+</footer>
+
+
+
+</body>
+
+</html>
